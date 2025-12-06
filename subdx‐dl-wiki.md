@@ -4,7 +4,7 @@ Welcome to the subdx-dl wiki!
 
 ## Configure bypass methods
 
-1. Semi-automatic bypass
+### 1. Semi-automatic bypass
 
 - Firts you must configure a chromium browser of obtain credentials
 
@@ -30,18 +30,18 @@ sdx-dl --bypass
 
 - And it's all now you can perform a normal searches.
 
-2. Manual bypass
+### 2. Manual bypass
 
 - You must enter to subdivx site and then open the developer option (DevTools) in your browser then copy the cookies and user agent of the current browser.
 
 - Copy the cf_clearance and sdx cookies values.
 - Copy the user agent of the browser.
 
-### Manual cookies
+#### Manual cookies
 <img width="528" height="222" alt="manual_cookies_en" src="https://github.com/user-attachments/assets/fd53c101-3a5c-4e08-840b-f718908c657f" />
 
 
-### Manual user agent
+#### Manual user agent
 <img width="872" height="136" alt="manual_user_agent_en" src="https://github.com/user-attachments/assets/78b41fc0-e00a-40b4-99c9-5ac2b2f7623e" />
 
 
@@ -64,7 +64,7 @@ OR
 sdx-dl --bypass force
 ```
 
-3. Using the SubX API
+### 3. Using the SubX API
 
 - You can use the SubX API creating an API key and pass it to subdx-dl config, the key can be obtained from the site: [SubX site](https://subx-api.duckdns.org/)
 
