@@ -72,7 +72,7 @@ sdx-dl --bypass force
 sdx-dl -c SubX the.key.API
 ```
 
-- Just in above command replace _the.key.API_ with the key provide from SubX.
+- Just in above command replace _the.key.API_ with the key provided from SubX.
 
 > If you don't pass a API key you will get a warning and the bypass method don't will work.
 
