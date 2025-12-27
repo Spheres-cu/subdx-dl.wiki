@@ -82,4 +82,20 @@ sdx-dl -c SubX the.key.API
 sdx-dl -r SubX
 ```
 
+### 4. Automatic bypass
+
+- Since version [2.0.7](https://github.com/Spheres-cu/subdx-dl/releases/tag/2.0.7) the app can execute automatic bypass when the credentials expired
+
 - That's all about bypass methods.
+
+# Completions config
+
+- You can activate the commands completions in the console for bash (Linux) or cmd (Windows) using the following completions files:
+
+- For bash (Linux): [sdx-dl.bash-completion](https://raw.githubusercontent.com/Spheres-cu/subdx-dl/refs/heads/main/.resources/sdx-dl.bash-completion?raw=true)
+
+> In Linux just put sdx-dl.bash-completion in somewhere and add as source in .bashrc or .profile
+
+- For cmd (Windows) using [clink](https://github.com/chrisant996/clink) : [subdx-dl.lua](https://raw.githubusercontent.com/Spheres-cu/subdx-dl/refs/heads/main/.resources/subdx-dl.lua?raw=true)
+
+> In Windows with clink installed just put subdx-dl.lua into %LOCALAPPDATA%\clink
