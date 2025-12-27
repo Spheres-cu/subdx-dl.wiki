@@ -88,7 +88,7 @@ sdx-dl -r SubX
 
 - That's all about bypass methods.
 
-# Completions config
+# Completions files
 
 - You can activate the commands completions in the console for bash (Linux) or cmd (Windows) using the following completions files:
 
@@ -99,3 +99,7 @@ sdx-dl -r SubX
 - For cmd (Windows) using [clink](https://github.com/chrisant996/clink) : [subdx-dl.lua](https://raw.githubusercontent.com/Spheres-cu/subdx-dl/refs/heads/main/.resources/subdx-dl.lua?raw=true)
 
 > In Windows with clink installed just put subdx-dl.lua into %LOCALAPPDATA%\clink
+
+> You can find this files inside the .resources folder in the project.
+
+
