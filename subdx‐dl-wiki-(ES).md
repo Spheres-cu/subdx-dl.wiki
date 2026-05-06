@@ -190,6 +190,6 @@ Ejemplo de archivo `.env`:
 | Mi solicitud fue rechazada | Revisa la descripción de tu aplicación: TMDB puede rechazar claves que parezcan spam o que se utilicen con fines comerciales sin autorización. Escribe una descripción clara y honesta. |
 | La clave API no funciona | Comprueba que hayas copiado la cadena **Clave API (autenticación v3)** exactamente. Verifica también que estés utilizando el punto final correcto y que no hayas superado los límites de solicitudes. |
 
---
+---
 
 Ahora tienes una clave API de TMDB que funciona y puedes integrarla en la aplicación subdx. ¡Felices búsquedas! 🎬
