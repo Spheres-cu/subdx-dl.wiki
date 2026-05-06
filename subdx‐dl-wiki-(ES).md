@@ -104,3 +104,100 @@ sdx-dl -r SubX
 > En Windows con clink instalado, simplemente copie subdx-dl.lua en %LOCALAPPDATA%\clink
 
 > Puede encontrar estos archivos en la carpeta .resources del proyecto.
+
+# Clave API de TMDB
+
+Esta guía te mostrará los pasos necesarios para obtener una clave API de [The Movie Database (TMDB)](https://www.themoviedb.org/).
+
+Una clave API de TMDB es necesaria para que la aplicación (subdx) pueda realizar búsquedas de películas y series de televisión en IMDb.
+
+## Requisitos previos
+
+- Una dirección de correo electrónico válida.
+- (Opcional) Una cuenta de TMDB: crearás una durante el proceso si no tienes una.
+
+## Instrucciones paso a paso
+
+### 1. Visita el sitio web de TMDB
+Abre tu navegador y accede a [https://www.themoviedb.org/](https://www.themoviedb.org/).
+
+### 2. Registrarse / Iniciar sesión
+- Si **ya tiene una cuenta**, haga clic en **"Iniciar sesión"** en la esquina superior derecha e inicie sesión.
+- Si es **nuevo**, haga clic en **"Unirse a TMDB"** y complete el formulario de registro (nombre de usuario, correo electrónico, contraseña).
+
+Después de registrarse, confirme su dirección de correo electrónico a través del enlace que recibirá en su bandeja de entrada.
+
+### 3. Acceder a la sección API
+Una vez que haya iniciado sesión:
+- Haga clic en su **avatar** (icono de perfil) en la esquina superior derecha.
+
+- En el menú desplegable, seleccione **"Configuración"**.
+
+- En la barra lateral izquierda de la página de Configuración, haga clic en **"API"**.
+
+### 4. Solicitar una clave API
+Verá una página con dos opciones:
+- **Desarrollador**: para proyectos personales/no comerciales (gratuito, con límite de uso).
+- **Comercial** – para aplicaciones de producción/comerciales (requiere aprobación adicional).
+
+**Para casi todos los proyectos de GitHub de código abierto o personales, seleccione *Desarrollador*.**
+Haga clic en el botón **"Solicitar una clave API"** en la sección Desarrollador.
+
+### 5. Complete el formulario de solicitud de clave API
+Aparecerá un formulario solicitando información básica sobre su aplicación:
+
+| Campo | Descripción |
+
+|-------|-------------|
+
+| **Nombre de la aplicación** | Elija un nombre que identifique su proyecto (por ejemplo, "MyMovieWiki"). |
+
+| **URL de la aplicación** | Si tiene un sitio web o repositorio público, puede ingresarlo. Para proyectos locales/privados, puede poner `http://localhost` o la URL de su repositorio de GitHub. |
+
+| **Descripción de la aplicación** | Explique brevemente qué hace su proyecto y que necesita la clave API para fines no comerciales/educativos. |
+
+> **Descripción de ejemplo:**
+> *"Esta es una herramienta de código abierto para recomendaciones de películas. La clave API se utilizará únicamente para desarrollo y aprendizaje. Prohibido su uso comercial."*
+
+Acepta los **Términos de uso** (léelos si lo deseas) y haz clic en **"Enviar"**.
+
+### 6. Copia tu clave API
+Tras enviar el formulario, serás redirigido a tu página de **Resumen de la API**.
+
+Deberías ver tu nueva clave API:
+
+- **Clave API (autenticación v3)**: una cadena alfanumérica larga.
+
+- **Token de acceso de lectura de la API (autenticación v4)**: opcional, pero puedes ignorarlo si usas la versión 3.
+
+Haz clic en el botón **"Copiar"** junto a la clave API para copiarla al portapapeles.
+
+### 7. Guarda tu clave API de forma segura
+⚠️ **Importante:** Nunca subas tu clave API directamente a tu repositorio de GitHub, especialmente si es público. En su lugar, utilice variables de entorno o un archivo de configuración excluido del control de versiones (por ejemplo, `.env` añadido a `.gitignore`).
+
+Ejemplo de archivo `.env`:
+
+## Notas adicionales
+
+- **Límites de velocidad:** La clave gratuita para desarrolladores permite aproximadamente **50 solicitudes por segundo** (puede variar). Para la mayoría de los proyectos pequeños, esto es más que suficiente.
+
+- **Regeneración de clave:** Si su clave se ve comprometida, puede volver a la página de Configuración de la API y hacer clic en **"Regenerar"**.
+
+- **¿Necesita ayuda?** TMDB ofrece [documentación oficial](https://developers.themoviedb.org/3/getting-started/introduction) y un [foro de soporte](https://www.themoviedb.org/talk).
+
+## Solución de problemas
+
+| Problema | Solución |
+
+|-------|----------|
+
+| No veo la opción de menú "API" | Asegúrate de haber iniciado sesión y de estar en la página de **Configuración**. Si aún no aparece, espera unos minutos después de recibir la confirmación por correo electrónico. |
+
+| Mi solicitud fue rechazada | Revisa la descripción de tu aplicación: TMDB puede rechazar claves que parezcan spam o que se utilicen con fines comerciales sin autorización. Escribe una descripción clara y honesta. |
+
+| La clave API no funciona | Comprueba que hayas copiado la cadena **Clave API (autenticación v3)** exactamente. Verifica también que estés utilizando el punto final correcto y que no hayas superado los límites de solicitudes. |
+
+--
+
+Ahora tienes una clave API de TMDB que funciona y puedes integrarla en la aplicación subdx. ¡Felices búsquedas! 🎬
+
