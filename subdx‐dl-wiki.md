@@ -181,5 +181,19 @@ Example `.env` file:
 
 ---
 
-Now you have a working TMDB API key and can integrate it into the subdx app. Happy searches! 🎬
+## Adding TMDB API key
+
+After obtain an API key you must add it to subdx app:
+
+```bash
+sdx-dl -c imdb <your_API_key>
+```
+
+> If you are using the portable app:
+> ```bash
+> subdx-dl -c imdb <your_API_key>
+> ```
+ 
+Now you have an integrate TMDB API key in to the subdx app. Happy searches! 🎬
+
 
