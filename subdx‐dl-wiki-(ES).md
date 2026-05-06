@@ -192,4 +192,18 @@ Ejemplo de archivo `.env`:
 
 ---
 
-Ahora tienes una clave API de TMDB que funciona y puedes integrarla en la aplicación subdx. ¡Felices búsquedas! 🎬
+## Agregar la clave API de TMDB
+
+Tras obtener la clave API, debes agregarla a la aplicación subdx:
+
+```bash
+sdx-dl -c imdb <tu_clave_API>
+```
+
+> Si usas la aplicación portable:
+> ```bash
+> subdx-dl -c imdb <tu_clave_API>
+> ```
+
+Ahora ya tienes una clave API de TMDB integrada en la aplicación subdx. ¡Felices búsquedas! 🎬
+
